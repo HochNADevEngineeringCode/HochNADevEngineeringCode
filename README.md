@@ -15,11 +15,12 @@ Mi enfoque está dedicado al diseño de experiencias e interfaces digitales (**U
 
 #### 🎨 Desarrollo UX/UI
 - [**CV Pro en Minutos**](https://hochnadevengineeringcode.github.io/CV_Pro_en_Minutos/) — Herramienta web enfocada en usabilidad y generación rápida de currículums profesionales.
-
-- *Próximamente: Nuevos sistemas de diseño e interfaces interactivas.*
+- **Analizador y Resumidor de PDFs (RAG)** *(En desarrollo)* — Interfaz web minimalista para cargar documentos extensos y consultarlos mediante un chat inteligente que responde con citas exactas por página.
 
 #### 🤖 IA Aplicada
-- **SmartBrief** *(En desarrollo activo)* — Aplicación web minimalista que transforma textos largos y desordenados en resúmenes ejecutivos y checklists de tareas estructurados mediante IA y SQL.
+- **SmartBrief** — Aplicación web minimalista que transforma textos largos y desordenados en resúmenes ejecutivos y checklists de tareas estructurados mediante IA y SQL.  
+  🔗 [**App en Vivo (Backend Python + SQL)**](https://smartbrief-rza5.onrender.com/) | [**Demo Estática (GitHub Pages)**](https://hochnadevengineeringcode.github.io/smartbrief/static/)
+- **Asistente Text-to-SQL** *(En desarrollo)* — Buscador web conectado a bases de datos SQL que traduce preguntas en lenguaje natural a consultas `SELECT` mediante Python y LLMs para filtrar y visualizar datos al instante.
 
 #### ⭐ Portafolio y Proyectos Favoritos
 - [**My Web — Hoch [N.A] {Dev-Eng & Code}**](https://hochnadevengineeringcode.github.io/My-Web-Hoch-N.A-Dev-Eng-Code-/) — Sitio personal con mis proyectos, arquitectura y contacto.
@@ -48,7 +49,7 @@ Mi enfoque está dedicado al diseño de experiencias e interfaces digitales (**U
 | **Entorno de Trabajo** | Manejo de terminal de comandos, configuración de entorno local y ejecución de scripts. | Git Bash, VS Code, DBCode, Terminal Windows/Linux |
 | **Control de Versiones** | Registro de cambios por commits, manejo de ramas, repositorios remotos y versionado. | Git, GitHub |
 | **Código y Lógica** | Descomposición de problemas, algoritmos en Python, manipulación del DOM y maquetación web. | Python, HTML5, CSS3, JavaScript |
-| **Bases de Datos & Web** | Diseño relacional, consultas en SQL, integración de datos y despliegue en la nube. | SQL, GitHub Pages |
+| **Bases de Datos & Web** | Diseño relacional, consultas en SQL, integración de datos y despliegue en la nube. | SQL, GitHub Pages, Render |
 
 ---
 
