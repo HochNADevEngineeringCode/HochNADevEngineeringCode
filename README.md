@@ -14,14 +14,15 @@ Mi enfoque está dedicado al diseño de experiencias e interfaces digitales (**U
 ### 🚀 Proyectos Destacados a un Clic
 
 #### 🎨 Desarrollo UX/UI
-- [**CV Pro en Minutos**](https://hochnadevengineeringcode.github.io/CV-Pro-en-Minutos/) — Herramienta web enfocada en usabilidad y generación rápida de currículums profesionales.
+- [**CV Pro en Minutos**](https://hochnadevengineeringcode.github.io/CV_Pro_en_Minutos/) — Herramienta web enfocada en usabilidad y generación rápida de currículums profesionales.
+
 - *Próximamente: Nuevos sistemas de diseño e interfaces interactivas.*
 
 #### 🤖 IA Aplicada
 - **SmartBrief** *(En desarrollo activo)* — Aplicación web minimalista que transforma textos largos y desordenados en resúmenes ejecutivos y checklists de tareas estructurados mediante IA y SQL.
 
 #### ⭐ Portafolio y Proyectos Favoritos
-- [**My Web — Hoch [N.A] {Dev-Eng & Code}**](https://hochnadevengineeringcode.github.io/My-Web-Hoch-NA-Dev-Eng-Code-/) — Sitio personal con mis proyectos, arquitectura y contacto.
+- [**My Web — Hoch [N.A] {Dev-Eng & Code}**](https://hochnadevengineeringcode.github.io/My-Web-Hoch-N.A-Dev-Eng-Code-/) — Sitio personal con mis proyectos, arquitectura y contacto.
 
 ---
 
@@ -64,4 +65,4 @@ Utilizo la inteligencia artificial como copiloto técnico para optimizar tiempos
 ### 📫 Contacto
 
 - **Correo electrónico:** [angelnahuel1215@gmail.com](mailto:angelnahuel1215@gmail.com)
-- **LinkedIn:** [Mi Perfil](https://www.linkedin.com/in/TU-USUARIO-LINKEDIN)
+- **LinkedIn:** [Mi Perfil](https://www.linkedin.com/in/nahuel-hochnadel/)
