@@ -14,34 +14,29 @@ Mi enfoque está dedicado al diseño de experiencias e interfaces digitales (**U
 ### 🚀 Proyectos Destacados a un Clic
 
 #### 🎨 Desarrollo UX/UI
-* [**CV Pro en Minutos**](https://hochnadevengineeringcode.github.io/CV-Pro-en-Minutos/) — Herramienta web enfocada en usabilidad y generación rápida de currículums profesionales.
-* *Próximamente: Nuevos sistemas de diseño e interfaces interactivas.*
+- [**CV Pro en Minutos**](https://hochnadevengineeringcode.github.io/CV-Pro-en-Minutos/) — Herramienta web enfocada en usabilidad y generación rápida de currículums profesionales.
+- *Próximamente: Nuevos sistemas de diseño e interfaces interactivas.*
 
 #### 🤖 IA Aplicada
-* **SmartBrief** *(En desarrollo activo)* — Aplicación web minimalista que transforma textos largos y desordenados en resúmenes ejecutivos y checklists de tareas estructurados mediante IA y SQL.
+- **SmartBrief** *(En desarrollo activo)* — Aplicación web minimalista que transforma textos largos y desordenados en resúmenes ejecutivos y checklists de tareas estructurados mediante IA y SQL.
 
 #### ⭐ Portafolio y Proyectos Favoritos
-* [**My Web — Hoch [N.A] {Dev-Eng & Code}**](https://hochnadevengineeringcode.github.io/My-Web-Hoch-NA-Dev-Eng-Code-/) — Sitio personal con mis proyectos, arquitectura y contacto.
+- [**My Web — Hoch [N.A] {Dev-Eng & Code}**](https://hochnadevengineeringcode.github.io/My-Web-Hoch-NA-Dev-Eng-Code-/) — Sitio personal con mis proyectos, arquitectura y contacto.
 
 ---
 
 ### 🛠️ Tecnologías y Herramientas Dedicadas
 
 **Stack Principal (En uso activo):**
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=html,css,js,py,mysql,git,github,figma&theme=dark&perline=8" alt="HTML5, CSS3, JavaScript, Python, SQL, Git, GitHub, Figma" />
+  </a>
 </p>
 
 **Stack de Especialización (Roadmap activo UX/UI & AI):**
-* **Frontend & UI Moderno:** React, Next.js, TypeScript, Tailwind CSS, Shadcn/ui, Framer Motion.
-* **IA Aplicada & Backend:** APIs & SDKs (LLM Structured Outputs), FastAPI, Streamlit.
+- **Frontend & UI Moderno:** React, Next.js, TypeScript, Tailwind CSS, Shadcn/ui, Framer Motion.
+- **IA Aplicada & Backend:** APIs & SDKs (LLM Structured Outputs), FastAPI, Streamlit.
 
 ---
 
@@ -60,13 +55,13 @@ Mi enfoque está dedicado al diseño de experiencias e interfaces digitales (**U
 
 Utilizo la inteligencia artificial como copiloto técnico para optimizar tiempos de desarrollo y mantener buenas prácticas de código:
 
-* **Especificaciones precisas:** Defino objetivos, estados visuales y alcance de cada módulo antes de solicitar sugerencias de código.
-* **Revisión y pruebas:** Analizo, pruebo y adapto cada solución generada para asegurar que cumpla con el estándar requerido.
-* **Flujo ágil:** Agilizo la consulta de documentación, el diseño de estructuras de datos y la depuración de errores.
+- **Especificaciones precisas:** Defino objetivos, estados visuales y alcance de cada módulo antes de solicitar sugerencias de código.
+- **Revisión y pruebas:** Analizo, pruebo y adapto cada solución generada para asegurar que cumpla con el estándar requerido.
+- **Flujo ágil:** Agilizo la consulta de documentación, el diseño de estructuras de datos y la depuración de errores.
 
 ---
 
 ### 📫 Contacto
 
-* **Correo electrónico:** [angelnahuel1215@gmail.com](mailto:angelnahuel1215@gmail.com)
-* **LinkedIn:** [Mi Perfil](https://www.linkedin.com/in/TU-USUARIO-LINKEDIN)
+- **Correo electrónico:** [angelnahuel1215@gmail.com](mailto:angelnahuel1215@gmail.com)
+- **LinkedIn:** [Mi Perfil](https://www.linkedin.com/in/TU-USUARIO-LINKEDIN)
