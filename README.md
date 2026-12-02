@@ -20,7 +20,7 @@ Mi enfoque está dedicado al diseño de experiencias e interfaces digitales (**U
 #### 🤖 IA Aplicada
 - **SmartBrief** — Aplicación web minimalista que transforma textos largos y desordenados en resúmenes ejecutivos y checklists de tareas estructurados mediante IA y SQL.  
   🔗 [**App en Vivo (Backend Python + SQL)**](https://smartbrief-rza5.onrender.com/) | [**Demo Estática (GitHub Pages)**](https://hochnadevengineeringcode.github.io/smartbrief/static/)
-- **Asistente Text-to-SQL** *(En desarrollo)* — Buscador web conectado a bases de datos SQL que traduce preguntas en lenguaje natural a consultas `SELECT` mediante Python y LLMs para filtrar y visualizar datos al instante.
+- [**SQLMind**](https://sqlmind-ukah.onrender.com/) — Generador web que traduce preguntas en lenguaje natural a consultas `SQL` mediante Python y LLMs para filtrar y visualizar datos al instante, esto esta diseñado para principiantes en el desarrollo de Datos o mejorar la eficiencia a la hora de hacer una consulta en bases de datos.
 
 #### ⭐ Portafolio y Proyectos Favoritos
 - [**My Web — Hoch [N.A] {Dev-Eng & Code}**](https://hochnadevengineeringcode.github.io/My-Web-Hoch-N.A-Dev-Eng-Code-/) — Sitio personal con mis proyectos, arquitectura y contacto.
